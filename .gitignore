@@ -1,0 +1,17 @@
+# Wazuh / SIEM runtime data (can be large or contain host details)
+alerts.json
+*.log
+logs/
+archives/
+
+# Local / environment
+*.local
+*.tmp
+.env
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
